@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:padding="50dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="50dp"
+        android:text="Salary"
+        android:id="@+id/salary_question"
+
+        app:layout_constraintTop_toTopOf="parent"/>
+
+
+
+    <EditText
+        android:id="@+id/salary_gap"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+
+        app:layout_constraintTop_toBottomOf="@id/salary_question"
+        />
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Rent"
+        android:id="@+id/rent_question"
+
+        app:layout_constraintTop_toBottomOf="@id/salary_gap"
+        />
+
+    <EditText
+        android:id="@+id/spent_on_rent_gap"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+
+
+        app:layout_constraintTop_toBottomOf="@id/rent_question"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Food"
+        android:id="@+id/food_question"
+
+        app:layout_constraintTop_toBottomOf="@id/spent_on_rent_gap"/>
+
+    <EditText
+        android:id="@+id/spent_on_food_gap"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+
+        app:layout_constraintTop_toBottomOf="@id/food_question"/>
+
+    <Button
+
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Submit"
+        android:id="@+id/submit_button"
+
+        app:layout_constraintTop_toBottomOf="@id/spent_on_food_gap"/>
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:id="@+id/pop_text_for_not_filling_gaps_correctly"
+
+
+        app:layout_constraintTop_toBottomOf="@id/submit_button"
+        />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
